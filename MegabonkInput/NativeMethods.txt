@@ -1,0 +1,9 @@
+WNDPROC
+GetCurrentProcessId
+EnumWindows
+GetWindowThreadProcessId
+SetWindowLongPtr
+CallWindowProc
+VIRTUAL_KEY
+GetWindowText
+GetClassName

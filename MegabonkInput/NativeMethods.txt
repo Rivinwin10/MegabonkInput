@@ -7,3 +7,4 @@ CallWindowProc
 VIRTUAL_KEY
 GetWindowText
 GetClassName
+DefWindowProc

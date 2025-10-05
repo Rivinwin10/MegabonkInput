@@ -1,0 +1,9 @@
+{
+    "name": "MegabonkInput",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/Rivinwin10/MegabonkInput",
+    "description": "A library to enable easy and reliable hotkeys on keyboard and gamepad for Windows.",
+    "dependencies": [
+        "BepInEx-BepInExPack_IL2CPP-6.0.733"
+    ]
+}

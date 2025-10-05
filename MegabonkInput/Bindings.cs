@@ -3,9 +3,8 @@ using System.Collections.Generic;
 
 namespace MegabonkInput {
 	public class Keybind {
-		public static readonly List<Keybind> allBinds = []; // do not direclty add or remove from within another plugin, use the methods exposed on each element to enable, disable, and release them
-		internal static Dictionary<uint, Keymapping> enabledBinds = []; // This is the memory/cpu chokepoint, my research leads me to believe that a Dictionary with a uint as its key wont perform any hashes so it's almost direct lookup
-		private static int maxDescriptionLength = 32; // an arbitrary number so that when UIs display the description they dont have to sanitize as much
+		public static readonly List<Keybind> allBinds = []; // do not directly manipulate from within another plugin, use the methods exposed on each element to enable, disable, and release them and they'll remove themselves from this list as necessary
+		private static int maxDescriptionLength = 32; // an arbitrary number so that when UIs display the description they dont have to sanitize as much, your description will be truncated after 32 characters
 
 		private bool released = false;
 
@@ -39,9 +38,12 @@ namespace MegabonkInput {
 			}
 		}
 
-		public string description;
+		private string description;
+		public string Description {
+			get { return description; }
+		}
 
-		internal Action onPress;
+		internal Action onPress; // Keybinds are kind of defined by their action and description, if you messed up the instantiation or want to change one of these values just Release the keybind and create a new one with the correct values 
 		private uint id;
 
 		private bool enabled = false;
@@ -61,7 +63,7 @@ namespace MegabonkInput {
 		}
 
 		private void Load() {
-			id = ((uint)press << 16) | (uint)key;
+			id = ((uint)press << 16) | (uint)key; // simplified hash algorithm
 			foreach (InputLayer layer in KeybindCollection.managedLayers) {
 				if (activeLayers.HasFlag(layer)) {
 					Keymapping tempMap;
@@ -155,7 +157,7 @@ namespace MegabonkInput {
 			GenerateActionArray();
 		}
 
-		// This method (called a few times) wastes performance using a HashSet and converting to an array so that the foreach loops in HookInput (called many thousands of times) can be faster.
+		// This method wastes performance using a HashSet and converting to an array but the result is high performance frame to frame when only the array is iterated
 		private void GenerateActionArray() {
 			HashSet<Action> uniqueActions = new(actions);
 			actionsArray = new Action[uniqueActions.Count];

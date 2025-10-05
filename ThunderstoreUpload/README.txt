@@ -1,15 +1,12 @@
 # What?
-This is a library mod that hooks all window messages sent to the game window, allowing reliable input processing independant of framerate or gamestate. It doesn't add any functionality to the game by itself, but rather exposes a single constructor on the class "Keybind" to other modders. The resulting Keybind doesn't need to be held in scope as it can be accessed later at Keybind.allBinds, but can be cached and used to change it's properties at runtime. It allows being toggled on and off as well as changing it's keycode and trigger type with imediate effect.
+This is a library mod that hooks all window messages sent to the game window, allowing reliable input processing and the potential for input blocking and acting on messages such as losing and gaining focus. It doesn't add any functionality to the game by itself, but rather exposes a single constructor on the class "Keybind" and properties to control the keybinds behaviour during runtime.
 
 # Why?
-I spent 3 minutes learning it was possible, 30 minutes failing to find a reference to normal input systems in Megabonk, 3 hours researching Rewired and how I might hook it at runtime, and 30 hours writing this alternative, in that order.
-On one hand I expect theres an easier way like importing a unity dll or hooking a Rewired method I missed, but on the other this one is flexible and really easy to use.
+I arbitrarily decided I wanted keyboard hotkeys. I spent 3 minutes learning it was possible, 30 minutes failing to find a reference to normal input systems in Megabonk, 3 hours researching Rewired and how I might hook it at runtime, and 30 hours writing this alternative, in that order.
+On one hand I expect theres an easier way like importing a unity dll or hooking a Rewired method I missed, but on the other this one is flexible and really easy to use. It also brings me one step closer to a Dear ImGui Injector.
 
 # How?
-The mod boots up, grabs the unity window by the handle, and swaps it's window message handler for a new one. A mod can create a Keybind at any time and when it does entries are automatically created in a harcoded structure of Dictionaries. Each time Windows sends an event to the window it goes directly to this mod. The event data is hashed in the most simplistic way imaginable for speed, taking advantage of the fact that we only care about some of the variables in the message and they contain Microsoft enum values that don't aproach the max value of the type. We use this hash to access the Dictionaries of keybinds with what I think is close to O(1) speeds but is of course something higher than that. The delegates to call are all preloaded into an array for efficient looping so everything is done as quickly as possible in the per-frame updates.
-
-# I don't believe you
-As a modder you just need to
+You just need to
 1) Include MegabonkInput.dll in your project
 2) Integrate the MegabonkInput.Keybind type into your code following the example below
 3) Decorate your BasePlugin with [BepInDependency("MegabonkInput")]
@@ -46,8 +43,9 @@ Creating a Keybind is as easy as
 		}
 	}
 
-# That was easy
+# Who?
 Not only is it astoundingly easy to use, but it was also really easy to write. Most of the hard bits came from 
 	https://github.com/xiaoxiao921/DearImGuiInjection
 Shoutouts to all of the modders who have touched that source code.
 It should be easy to expand the functionality to support mouse events and window focusing just as examples, they're all just messages already passing through the mod's handler, so if you have a particular need let me know.
+  -Rivinwin

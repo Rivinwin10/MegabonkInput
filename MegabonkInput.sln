@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MegabonkInput", "MegabonkInput\MegabonkInput.csproj", "{D5016398-DB20-481B-84B2-0C909B3331C5}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MegabonkInputExample", "..\MegabonkInputExample\MegabonkInputExample\MegabonkInputExample.csproj", "{9B4EFADA-B4E1-0692-A6C4-0FD5A4C51A1C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -18,6 +20,12 @@ Global
 		{D5016398-DB20-481B-84B2-0C909B3331C5}.Release|Any CPU.Build.0 = Release|x64
 		{D5016398-DB20-481B-84B2-0C909B3331C5}.Windows|Any CPU.ActiveCfg = Windows|x64
 		{D5016398-DB20-481B-84B2-0C909B3331C5}.Windows|Any CPU.Build.0 = Windows|x64
+		{9B4EFADA-B4E1-0692-A6C4-0FD5A4C51A1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B4EFADA-B4E1-0692-A6C4-0FD5A4C51A1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B4EFADA-B4E1-0692-A6C4-0FD5A4C51A1C}.Release|Any CPU.ActiveCfg = Release|x64
+		{9B4EFADA-B4E1-0692-A6C4-0FD5A4C51A1C}.Release|Any CPU.Build.0 = Release|x64
+		{9B4EFADA-B4E1-0692-A6C4-0FD5A4C51A1C}.Windows|Any CPU.ActiveCfg = Release|Any CPU
+		{9B4EFADA-B4E1-0692-A6C4-0FD5A4C51A1C}.Windows|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

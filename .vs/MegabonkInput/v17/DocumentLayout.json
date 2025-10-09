@@ -3,12 +3,31 @@
   "WorkspaceRootPath": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|c:\\users\\rivinwin\\desktop\\programming\\megabonkinput\\megabonkinput\\megabonkinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|solutionrelative:megabonkinput\\megabonkinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|c:\\users\\rivinwin\\desktop\\programming\\megabonkinput\\megabonkinput\\bindings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|solutionrelative:megabonkinput\\bindings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4EFADA-B4E1-0692-A6C4-0FD5A4C51A1C}|..\\MegabonkInputExample\\MegabonkInputExample\\MegabonkInputExample.csproj|c:\\users\\rivinwin\\desktop\\programming\\megabonkinputexample\\megabonkinputexample\\plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|c:\\users\\rivinwin\\desktop\\programming\\megabonkinput\\megabonkinput\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|solutionrelative:megabonkinput\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|c:\\users\\rivinwin\\desktop\\programming\\megabonkinput\\megabonkinput\\controls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|solutionrelative:megabonkinput\\controls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|c:\\users\\rivinwin\\desktop\\programming\\megabonkinput\\megabonkinput\\mainthreaddispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|solutionrelative:megabonkinput\\mainthreaddispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|c:\\users\\rivinwin\\desktop\\programming\\megabonkinput\\megabonkinput\\patches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|solutionrelative:megabonkinput\\patches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|c:\\users\\rivinwin\\desktop\\programming\\megabonkinput\\megabonkinput\\megabonkinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5016398-DB20-481B-84B2-0C909B3331C5}|MegabonkInput\\MegabonkInput.csproj|solutionrelative:megabonkinput\\megabonkinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +37,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,28 +45,95 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
+              "Title": "MainThreadDispatcher.cs",
+              "DocumentMoniker": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\MainThreadDispatcher.cs",
+              "RelativeDocumentMoniker": "MegabonkInput\\MainThreadDispatcher.cs",
+              "ToolTip": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\MainThreadDispatcher.cs",
+              "RelativeToolTip": "MegabonkInput\\MainThreadDispatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T01:24:47.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Controls.cs",
+              "DocumentMoniker": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\Controls.cs",
+              "RelativeDocumentMoniker": "MegabonkInput\\Controls.cs",
+              "ToolTip": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\Controls.cs",
+              "RelativeToolTip": "MegabonkInput\\Controls.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T00:57:50.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Patches.cs",
+              "DocumentMoniker": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\Patches.cs",
+              "RelativeDocumentMoniker": "MegabonkInput\\Patches.cs",
+              "ToolTip": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\Patches.cs",
+              "RelativeToolTip": "MegabonkInput\\Patches.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T00:27:13.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\Enums.cs",
+              "RelativeDocumentMoniker": "MegabonkInput\\Enums.cs",
+              "ToolTip": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\Enums.cs",
+              "RelativeToolTip": "MegabonkInput\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T00:18:45.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Bindings.cs",
               "DocumentMoniker": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\Bindings.cs",
               "RelativeDocumentMoniker": "MegabonkInput\\Bindings.cs",
               "ToolTip": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\Bindings.cs",
               "RelativeToolTip": "MegabonkInput\\Bindings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAAANAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T23:50:22.323Z"
+              "WhenOpened": "2025-10-04T23:50:22.323Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Plugin.cs",
+              "DocumentMoniker": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInputExample\\MegabonkInputExample\\Plugin.cs",
+              "RelativeDocumentMoniker": "..\\MegabonkInputExample\\MegabonkInputExample\\Plugin.cs",
+              "ToolTip": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInputExample\\MegabonkInputExample\\Plugin.cs",
+              "RelativeToolTip": "..\\MegabonkInputExample\\MegabonkInputExample\\Plugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T00:34:27.345Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "MegaBonkInput.cs",
               "DocumentMoniker": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\MegaBonkInput.cs",
               "RelativeDocumentMoniker": "MegabonkInput\\MegaBonkInput.cs",
               "ToolTip": "C:\\Users\\Rivinwin\\Desktop\\Programming\\MegabonkInput\\MegabonkInput\\MegaBonkInput.cs",
               "RelativeToolTip": "MegabonkInput\\MegaBonkInput.cs",
-              "ViewState": "AgIAADUBAAAAAAAAAAAAAFEBAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAALQAAAAAAAAAAAAAANkAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T23:07:41.739Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-04T23:07:41.739Z"
             }
           ]
         }

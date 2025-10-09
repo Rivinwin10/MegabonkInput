@@ -1,0 +1,4 @@
+{
+  "$schema": "https://microsoft.github.io/CsWin32/schemas/NativeMethods.json",
+  "public": true
+}
